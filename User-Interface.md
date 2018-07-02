@@ -1,7 +1,7 @@
 This section explains elements on this mod's User Interface (UI).
 
 Please keep in mind that some elements are not always shown on the UI, so you
-will not always see it.
+will not always see them.
 
 ![Sample UI of this mod](https://user-images.githubusercontent.com/14175175/37846815-111951d0-2e8c-11e8-9342-4f96d261d695.png)
 

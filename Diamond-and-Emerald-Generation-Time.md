@@ -17,7 +17,7 @@ able to get the time, too.
 
 !["Searching signal..." is shown for next emerald generation time](https://user-images.githubusercontent.com/14175175/42143177-7315f772-7de6-11e8-9fef-e82c54fd69df.png)
 
-### Does this feature makes HBW Helper a hack?
+### Does this feature make HBW Helper a hack?
 Only Hypixel has the right to say what is a disallowed hack on their server and
 what is not. However, here is my argument that it is not a hack.
 
