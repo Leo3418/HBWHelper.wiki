@@ -1,6 +1,8 @@
 This feature shows times until next diamond generation and next emerald
 generation on this mod's user interface.
 
+![Next diamond generation time being shown on the user interface](https://user-images.githubusercontent.com/14175175/42143022-7d7210b2-7de5-11e8-8017-3fd0d90feee3.png)
+
 ## Frequently-asked Questions
 ### Instead of the time, why am I seeing `Searching signal...`?
 This is because you are too far away from a diamond generator or an emerald
@@ -12,6 +14,8 @@ When you approaches a generator, this message would be replaced by the time.
 More specifically, if you could see the text above the generator with
 [OptiFine](https://optifine.net/home)'s zoom-in feature, HBW Helper would be
 able to get the time, too.
+
+!["Searching signal..." is shown for next emerald generation time](https://user-images.githubusercontent.com/14175175/42143177-7315f772-7de6-11e8-9fef-e82c54fd69df.png)
 
 ### Does this feature makes HBW Helper a hack?
 Only Hypixel has the right to say what is a disallowed hack on their server and
@@ -55,6 +59,8 @@ the time and are not benefited from any unfair advantage. There are some
 instances where the generation time of a generator that seems too far away is
 reported, but in these instances, the text above the generator can still be seen
 if you try hard:
+
+![An emerald generator that is not obvious but is still visible](https://user-images.githubusercontent.com/14175175/42143121-1a29ad66-7de6-11e8-9dca-5f6e2ac83f8f.png)
 
 If you are still concerned, but you still want to use other features of this
 mod, you can turn this feature off in HBW Helper settings.
