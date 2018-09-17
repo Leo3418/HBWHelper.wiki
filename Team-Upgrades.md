@@ -10,6 +10,7 @@ This features shows all team upgrades you have got except the following:
 | :--: | :--- |
 | <img width="32" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/b/b3/Beacon.png?version=81915a907ec80a8611416242a3021088"> | This icon indicates that your team have unlocked the "Heal Pool" upgrade. |
 | <img width="32" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0b/Dragon_Egg.png?version=8bd103dc580f3603fde2a48f3cdf48b9"> | This icon indicates that your team have unlocked the "Dragon Buff" upgrade. |
+
 Actually, these icons are in accordance with the icons that Hypixel uses in the
 team upgrade shop.
 
