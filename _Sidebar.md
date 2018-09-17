@@ -1,3 +1,5 @@
+<b>Navigation</b>
+
 <a href="https://github.com/Leo3418/HBWHelper/wiki/">Home</a><br>
 
 <p><details>
@@ -17,5 +19,5 @@
 
 <p><details>
     <summary>Developer Manual</summary>
-    
+    To be written
 </details></p>
