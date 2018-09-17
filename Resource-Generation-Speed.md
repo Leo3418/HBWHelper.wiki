@@ -10,6 +10,7 @@ a.k.a. the level of "Forge" upgrade your team has got.
 | <img width="32" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/6/6a/Emerald.png?version=e005bb8738b383033f710c1731c7802a"> | This icon indicates that your team have unlocked the "Emerald Forge" upgrade. |
 | <img width="32" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/cd/Lava_Bucket.png?version=8fb69be83fa4433bba8e488ad9556ae6"> | This icon indicates that your team have unlocked the "Molten Forge" upgrade. |
 
+---
 Icons on this page are from [Minecraft Wiki](https://minecraft.gamepedia.com).
 The furnace icon is licensed under
 [Creative Commons Attribution-NonCommercial 3.0 License](https://creativecommons.org/licenses/by-nc/3.0/),

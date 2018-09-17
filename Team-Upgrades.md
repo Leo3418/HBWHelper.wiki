@@ -14,6 +14,7 @@ This features shows all team upgrades you have got except the following:
 Actually, these icons are in accordance with the icons that Hypixel uses in the
 team upgrade shop.
 
+---
 Icons on this page are from [Minecraft Wiki](https://minecraft.gamepedia.com)
 and are licensed under
 [Creative Commons Attribution-NonCommercial 3.0 License](https://creativecommons.org/licenses/by-nc/3.0/).
