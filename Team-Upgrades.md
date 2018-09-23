@@ -1,4 +1,5 @@
-This features shows all team upgrades you have got except the following:
+This features shows all team upgrades you have got, except the following,
+on this mod's user interface:
 - Resource generation speed (a.k.a. the level of the "Forge" upgrade)
 - Traps
 - Reinforced Armor (since it is shown in [armor information](https://github.com/Leo3418/HBWHelper/wiki/Armor-Information))

@@ -1,5 +1,6 @@
 This feature shows the resource generation speed level on your base island,
-a.k.a. the level of "Forge" upgrade your team has got.
+a.k.a. the level of "Forge" upgrade your team has got, on this mod's user
+interface.
 
 ## Legend
 | Icon | Meaning |
