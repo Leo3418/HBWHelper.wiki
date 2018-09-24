@@ -4,8 +4,7 @@
 
 <p><details>
     <summary>User Manual</summary>
-    <a href="https://github.com/Leo3418/HBWHelper/wiki/Requirements">Requirements</a><br>
-
+    <a href="https://github.com/Leo3418/HBWHelper/wiki/Requirements">Requirements</a>
     <details>
         <summary><a href="https://github.com/Leo3418/HBWHelper/wiki/User-Interface">User Interface</a></summary>
         <a href="https://github.com/Leo3418/HBWHelper/wiki/Diamond-and-Emerald-Generation-Time">Diamond and Emerald Generation Time</a><br>
