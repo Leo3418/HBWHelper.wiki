@@ -10,7 +10,7 @@ generator.
 When you are far from the generators, HBW Helper cannot read the text shown
 above the generators, nor can it obtain the time until the next generation from
 the text.  
-When you approaches a generator, this message would be replaced by the time.
+When you approach a generator, this message would be replaced by the time.
 More specifically, if you could see the text above the generator with
 [OptiFine](https://optifine.net/home)'s zoom-in feature, HBW Helper would be
 able to get the time, too.
