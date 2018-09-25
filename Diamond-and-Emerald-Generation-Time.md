@@ -63,7 +63,9 @@ if you try hard:
 ![An emerald generator that is not obvious but is still visible](https://user-images.githubusercontent.com/14175175/42143121-1a29ad66-7de6-11e8-9dca-5f6e2ac83f8f.png)
 
 If you are still concerned, but you still want to use other features of this
-mod, you can turn this feature off in HBW Helper settings.
+mod, you can
+[turn this feature off](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#Show-resource-generation-times)
+in HBW Helper settings.
 
 Please do keep in mind that my argument does not suggest official approval of
 this mod from Hypixel. Also, please remember that HBW Helper is distributed

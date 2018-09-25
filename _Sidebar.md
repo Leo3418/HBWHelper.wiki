@@ -14,6 +14,8 @@
         <a href="https://github.com/Leo3418/HBWHelper/wiki/Armor-Information">Armor Information</a><br>
         <a href="https://github.com/Leo3418/HBWHelper/wiki/Status-Effects">Status Effects</a><br>
     </details>
+    <a href="https://github.com/Leo3418/HBWHelper/wiki/Bed-Wars-Quick-Join">Bed Wars Quick Join</a><br>
+    <a href="https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration">Mod Configuration</a>
 </details></p>
 
 <p><details>
