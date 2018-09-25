@@ -23,7 +23,7 @@ in this mod's settings.
 ![The prompt asking you to select the current Dream mode](https://user-images.githubusercontent.com/14175175/45976498-ce155080-bffb-11e8-895f-beb73851e2ca.png)
 If you want to use this button, you need to check which Dream mode game (Rush,
 Ultimate, Castle, etc.) is active on Hypixel right now and
-[select it in this mod's settings](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#Current-Dream-mode).
+[select it in this mod's settings](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#current-dream-mode).
 
 When Hypixel rotates the game for Dream mode, and you click on a button for the
 previous Dream mode game in the quick join menu, you will receive a prompt from

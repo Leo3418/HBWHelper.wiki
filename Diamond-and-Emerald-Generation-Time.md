@@ -64,7 +64,7 @@ if you try hard:
 
 If you are still concerned, but you still want to use other features of this
 mod, you can
-[turn this feature off](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#Show-resource-generation-times)
+[turn this feature off](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#show-resource-generation-times)
 in HBW Helper settings.
 
 Please do keep in mind that my argument does not suggest official approval of
