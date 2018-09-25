@@ -7,6 +7,7 @@ This section explains the options in this mod's settings.
   - If you are in the main menu with the Minecraft logo, click on `Mods`.
 2. Select "HBW Helper" in the widget on the left side.
 3. Click on the `Config` button below the widget.
+
 ![HBW Helper Settings page](https://user-images.githubusercontent.com/14175175/46024186-16d01680-c09b-11e8-9d63-b3646384ac44.png)
 
 ## Options
@@ -50,6 +51,7 @@ option, the status effects information will not be shown.
 ### Position of HUD
 `Horizontal position of HUD` and `Vertical position of HUD` allow you to adjust
 the location of this mod's user interface on the HUD.
+
 ![Measurement of position](https://user-images.githubusercontent.com/14175175/46026422-27cf5680-c0a0-11e8-86a2-6fc8a20ccf8d.png)
 
 ### `Current Dream mode`
