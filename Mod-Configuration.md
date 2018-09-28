@@ -57,6 +57,9 @@ the location of this mod's user interface on the HUD.
 ### `Current Dream mode`
 This option lets you choose the current Dream mode game on Hypixel, so you may
 join a Dream mode game from the
-[Bed Wars Quick Join menu](https://github.com/Leo3418/HBWHelper/wiki/Bed-Wars-Quick-Join).  
+[Bed Wars Quick Join menu](https://github.com/Leo3418/HBWHelper/wiki/Bed-Wars-Quick-Join).
+
+![Effect of this option](https://user-images.githubusercontent.com/14175175/42121765-dc8a6402-7c67-11e8-9ccf-cbcceb87c128.png)
+
 Keep clicking on the button for this option to cycle through the list of Dream
 mode games until the name of the current game is shown.
