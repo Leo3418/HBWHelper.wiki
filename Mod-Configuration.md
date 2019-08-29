@@ -4,26 +4,42 @@ This section explains the options in this mod's settings.
 The way to adjust this mod's settings depends on which Minecraft version you install this mod on.
 
 ### On Minecraft 1.14.4: Using the Settings Command
-Due to limitations of Minecraft Forge for Minecraft 1.14.4, this mod does not have a graphical user interface for adjusting the settings. For more details, click [here](https://github.com/Leo3418/HBWHelper/wiki/Special-Notes-for-Minecraft-1.14.4#no-settings-screen-on-minecraft-1144).
+Due to limitations of Minecraft Forge for Minecraft 1.14.4, this mod does not
+have a graphical user interface for adjusting the settings. For more details,
+click
+[here](https://github.com/Leo3418/HBWHelper/wiki/Special-Notes-for-Minecraft-1.14.4#no-settings-screen-on-minecraft-1144).
 
 Instead, you have to use the settings command - `/hbwhs` - to change this mod's options.
 
 ![Output of the Settings Command](https://user-images.githubusercontent.com/14175175/63939443-e3abb980-ca99-11e9-8699-eb12f3c95d14.png)
 
 #### Usage
-- Typing only `/hbwhs` gives you a list of option names and their corresponding values.
+- Typing only `/hbwhs` gives you a list of option names and their corresponding
+  values.
 - Typing `/hbwhs desc` gives you a list of option names and their descriptions.
-- Typing `/hbwhs desc [option]` gives you the option's detailed explanation and allowed values (replace `[option]` with the proper option name). For example:
-  - `/hbwhs desc hudX` can tell you the range of integer values this option accepts.
-  - `/hbwhs desc currentDreamMode` can tell you what Dream modes are supported by this mod.
-- Typing `/hbwhs set [option] [new value]` changes an option's value. Spaces are allowed in the new value. For example:
-  - `/hbwhs set alwaysShowEffects true` will let this mod always show status effect information on the HUD.
-  - `/hbwhs set currentDreamMode Lucky Blocks` will set the current Dream mode to Lucky Blocks.
+- Typing `/hbwhs desc [option]` gives you the option's detailed explanation and
+  allowed values (replace `[option]` with the proper option name). For example:
+  - `/hbwhs desc hudX` can tell you the range of integer values this option
+    accepts.
+  - `/hbwhs desc currentDreamMode` can tell you what Dream modes are supported
+    by this mod.
+- Typing `/hbwhs set [option] [new value]` changes an option's value. Spaces
+  are allowed in the new value. For example:
+  - `/hbwhs set alwaysShowEffects true` will let this mod always show status
+    effect information on the HUD.
+  - `/hbwhs set currentDreamMode Lucky Blocks` will set the current Dream mode
+    to Lucky Blocks.
 
 #### Notes
-- When you type in the command, it will show up in red in the message box. This is normal for this command.
-- All commands, options, or values you type in are case-sensitive, so please type carefully. I apologize for the lack of auto-completion for this command, but I have not discovered the correct way to implement it for a client-side command on Forge for Minecraft 1.14.4.
-- When you are using the `/hbwhs set` command, pay attention to the number of spaces between the option name and the new value. There should only be 1 space between them.
+- When you type in the command, it will show up in red in the message box. This
+  is normal for this command.
+- All commands, options, or values you type in are case-sensitive, so please
+  type carefully. I apologize for the lack of auto-completion for this command,
+  but I have not discovered the correct way to implement it for a client-side
+  command on Forge for Minecraft 1.14.4.
+- When you are using the `/hbwhs set` command, pay attention to the number of
+  spaces between the option name and the new value. There should only be 1
+  space between them.
 
 ### On Older Minecraft Versions: Opening the Settings Page
 1. Open the mod options page of Minecraft Forge:
@@ -86,5 +102,6 @@ join a Dream mode game from the
 
 ![Effect of this option](https://user-images.githubusercontent.com/14175175/42121765-dc8a6402-7c67-11e8-9ccf-cbcceb87c128.png)
 
-Keep clicking on the button for this option in the settings page to cycle through the list of Dream
-mode games until the name of the current game is shown.
+Keep clicking on the button for this option in the settings page to cycle
+through the list of Dream mode games until the name of the current game is
+shown.
