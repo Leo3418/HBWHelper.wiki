@@ -14,3 +14,4 @@
 </details>
 <p><a href="https://github.com/Leo3418/HBWHelper/wiki/Bed-Wars-Quick-Join">Bed Wars Quick Join</a></p>
 <p><a href="https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration">Mod Configuration</a></p>
+<p><a href="https://github.com/Leo3418/HBWHelper/wiki/Special-Notes-for-Minecraft-1.14.4">Special Notes for Minecraft 1.14.4</a></p>
