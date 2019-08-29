@@ -5,11 +5,11 @@ Minecraft clients newer than 1.12.2, which made the the 1.14.4 variant of this
 mod a little bit special. This wiki page will explain some things that are
 worth noticing before you install this mod on Minecraft 1.14.4.
 
-## No Settings Screen on Minecraft 1.14.4 If you have installed HBW Helper on
-an older version of Minecraft, you might have used this mod's settings screen
-to adjust some options, such as choosing the current Dream mode game on
-Hypixel. Unfortunately, the equivalent settings screen cannot be shipped on
-Minecraft 1.14.4.
+## No Settings Screen on Minecraft 1.14.4
+If you have installed HBW Helper on an older version of Minecraft, you might
+have used this mod's settings screen to adjust some options, such as choosing
+the current Dream mode game on Hypixel. Unfortunately, the equivalent settings
+screen cannot be shipped on Minecraft 1.14.4.
 
 In 1.13 and 1.14, Mojang has made a lot of changes to Minecraft, rendered many
 existing components in Forge, including the framework that allowed mods to have
@@ -41,11 +41,11 @@ I think this is not a significant issue for the following reasons:
   is like a road work: the alternative path might be bumpy, but once the work
   is complete, you no longer need to worry about it.
 
-## Mod Settings on Minecraft 1.14.4 and Older Versions are Separate If you have
-installed HBW Helper on an older version of Minecraft, and you upgrade to
-1.14.4, your original settings for this mod will not be applied, although they
-are preserved and will still be applied if you go back to the old Minecraft
-version.
+## Mod Settings on Minecraft 1.14.4 and Older Versions are Separate
+If you have installed HBW Helper on an older version of Minecraft, and you
+upgrade to 1.14.4, your original settings for this mod will not be applied,
+although they are preserved and will still be applied if you go back to the old
+Minecraft version.
 
 If you have installed HBW Helper on Minecraft 1.14.4, and you downgrade to an
 older version of Minecraft, your original settings for this mod will not be
@@ -61,11 +61,11 @@ the settings command mentioned in the "no settings screen" section, then
 unfortunately, this will not work because this mod's settings on 1.14.4 and
 older versions are separate.
 
-## No Support Planned for Minecraft 1.13.2, 1.14.2, and 1.14.3 Although HBW
-Helper strives to support all Minecraft client versions that are supported by
-Hypixel, because Minecraft Forge seemed to stop supporting Minecraft 1.13.2,
-1.14.2, and 1.14.3 without any stable release for each of them, this mod does
-not, and will not, support them either.
+## No Support Planned for Minecraft 1.13.2, 1.14.2, and 1.14.3
+Although HBW Helper strives to support all Minecraft client versions that are
+supported by Hypixel, because Minecraft Forge seemed to stop supporting
+Minecraft 1.13.2, 1.14.2, and 1.14.3 without any stable release for each of
+them, this mod does not, and will not, support them either.
 
 As mentioned in the "no settings screen" section, Forge for the latest
 Minecraft versions is still work-in-progress. Most components that existed in
@@ -85,14 +85,13 @@ made some incompatible changes for 1.14.4, so this mod's source code for 1.14.4
 must be modified to support 1.14.2 and 1.14.3. One extra thing: for similar
 reason, this mod supports 1.8.9 while it does not support other 1.8.x releases.
 
-## Support for Minecraft 1.14.4 Might Cease Once a Newer Minecraft Release is
-Available As stated in the previous section, if a newer Minecraft version is
-released, then once the Minecraft Forge development team start supporting it,
-they will stop supporting Forge for Minecraft 1.14.4. At that moment, if a
-stable Forge release for 1.14.4 is still unavailable, and the new Forge release
-consists of any change incompatible with 1.14.4, then it is very likely for HBW
-Helper to start supporting the new Minecraft version and drop support for
-1.14.4.
+## Support for Minecraft 1.14.4 Might Cease Once a Newer Minecraft Release is Available
+As stated in the previous section, if a newer Minecraft version is released,
+then once the Minecraft Forge development team start supporting it, they will
+stop supporting Forge for Minecraft 1.14.4. At that moment, if a stable Forge
+release for 1.14.4 is still unavailable, and the new Forge release consists of
+any change incompatible with 1.14.4, then it is very likely for HBW Helper to
+start supporting the new Minecraft version and drop support for 1.14.4.
 
 ## Support for Minecraft 1.8.9, 1.9.x, 1.10.x, 1.11.x, and 1.12.x Will Maintain
 One of this mod's main goals is to support as many Minecraft client versions as
