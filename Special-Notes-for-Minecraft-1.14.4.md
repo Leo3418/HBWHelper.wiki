@@ -19,7 +19,7 @@ If you have installed HBW Helper on Minecraft 1.14.4, and you downgrade to an ol
 
 This is because Minecraft Forge has changed the format of configuration files as of Minecraft 1.13. The new format and the old one are not compatible.
 
-If you have ever thought about configuring this mod on an older Minecraft version with the settings screen first and then moving to 1.14.4 to avoid using the settings command mentioned in the "no settings screen" section, then unfortunately, you cannot do this because this mod's settings on 1.14.4 and older versions are separate.
+If you have ever thought about configuring this mod on an older Minecraft version with the settings screen first and then moving to 1.14.4 to avoid using the settings command mentioned in the "no settings screen" section, then unfortunately, this will not work because this mod's settings on 1.14.4 and older versions are separate.
 
 ## No Support Planned for Minecraft 1.13.2, 1.14.2, and 1.14.3
 Although HBW Helper strives to support all Minecraft client versions that are supported by Hypixel, because Minecraft Forge seemed to stop supporting Minecraft 1.13.2, 1.14.2, and 1.14.3 without any stable release for each of them, this mod does not, and will not, support them either.
@@ -32,6 +32,6 @@ Considering that this mod can support multiple Minecraft versions with a single 
 As stated in the previous section, if a newer Minecraft version is released, then once the Minecraft Forge development team start supporting it, they will stop supporting Forge for Minecraft 1.14.4. At that moment, if a stable Forge release for 1.14.4 is still unavailable, and the new Forge release consists of any change incompatible with 1.14.4, then it is very likely for HBW Helper to start supporting the new Minecraft version and drop support for 1.14.4.
 
 ## Support for Minecraft 1.8.9, 1.9.x, 1.10.x, 1.11.x, and 1.12.x Will Maintain
-One of this mod's main goals is to support as many Minecraft client versions as possible, not to support the latest versions or the popular versions only. While HBW Helper comes to 1.14.4, all Minecraft versions this mod has been already available on will still be supported.
+One of this mod's main goals is to support as many Minecraft client versions as possible, not to support the latest versions or the popular versions only. While HBW Helper comes to 1.14.4, all Minecraft versions on which this mod has been already available will still be supported.
 
-The only case where support for an old Minecraft version will certainly be dropped is when Hypixel stops supporting that version. It is less likely, but still somewhat possible, that I will drop support for unpopular old Minecraft versions when too many versions are concurrently supported. I will try my best to avoid this, but please understand that I have many other things to do in my life, and supporting more Minecraft versions usually requires more time and effort.
+The only case where support for an old Minecraft version will certainly be dropped is when Hypixel stops supporting that version. It is unlikely, but still somewhat possible, that I will drop support for unpopular old Minecraft versions when too many versions are concurrently supported. I will try my best to avoid this, but please understand that I have many other things to do in my life, and supporting more Minecraft versions usually requires more time and effort.
