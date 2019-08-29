@@ -28,7 +28,9 @@ solely for this mod, which can be time-consuming, it is wiser to wait for the
 new framework.
 
 However, you, as a user, still need a way to change this mod's options in game.
-So, I have decided to create a command for doing that as a temporary solution.
+So, I have decided to create a
+[command](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#on-minecraft-1144-using-the-settings-command)
+for doing that as a temporary solution.
 A command is less intuitive and harder to use than a settings screen; however,
 I think this is not a significant issue for the following reasons:
 - The settings screen is, and will be, still available on Minecraft 1.12.2 and
