@@ -5,11 +5,11 @@ interface.
 ## Legend
 | Icon | Meaning |
 | :--: | :--- |
-| <img width="32" alt="Furnace" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0f/Furnace.png?version=61804f51a03a60f5a160f8d0bbcf3d29"> | This icon, which is identical to the icon for the "Forge" upgrade in the team upgrade shop, is always the first icon in this row. |
-| <img width="32" alt="Iron ingot" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Iron_Ingot.png?version=28488023b1fcbe2de4f12c732a32ea6f"> | This icon indicates that your team have unlocked the "Iron Forge" upgrade. |
-| <img width="32" alt="Gold ingot" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/2/22/Gold_Ingot.png?version=3744e004db373c20c136f0d899b8de9d"> | This icon indicates that your team have unlocked the "Golden Forge" upgrade. |
-| <img width="32" alt="Emerald" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/6/6a/Emerald.png?version=e005bb8738b383033f710c1731c7802a"> | This icon indicates that your team have unlocked the "Emerald Forge" upgrade. |
-| <img width="32" alt="Lava bucket" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/cd/Lava_Bucket.png?version=8fb69be83fa4433bba8e488ad9556ae6"> | This icon indicates that your team have unlocked the "Molten Forge" upgrade. |
+| <img width="32" alt="Furnace" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0f/Furnace.png?version=a5833e634f7ccefa1113a0ba93049ce2"> | This icon, which is identical to the icon for the "Forge" upgrade in the team upgrade shop, is always the first icon in this row. |
+| <img width="32" alt="Iron ingot" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0a/Iron_Ingot.png?version=92d41653c00eb22f9ae89525dab50e61"> | This icon indicates that your team have unlocked the "Iron Forge" upgrade. |
+| <img width="32" alt="Gold ingot" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/22/Gold_Ingot.png?version=cf308b76f8013a6380511c5942f76879"> | This icon indicates that your team have unlocked the "Golden Forge" upgrade. |
+| <img width="32" alt="Emerald" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/7/74/Emerald_TextureUpdate.png?version=afa9fe8adfa510abf6e3cb61da447737"> | This icon indicates that your team have unlocked the "Emerald Forge" upgrade. |
+| <img width="32" alt="Lava bucket" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/cd/Lava_Bucket.png?version=96a584226328973adcfc409fb31005f9"> | This icon indicates that your team have unlocked the "Molten Forge" upgrade. |
 
 ---
 Icons on this page are from [Minecraft Wiki](https://minecraft.gamepedia.com).
