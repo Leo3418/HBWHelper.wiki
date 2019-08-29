@@ -3,7 +3,7 @@ the following requirements.
 
 | Requirement | Explanation |
 | :--- | :--- |
-| Minecraft 1.8.9, 1.12.2, or any release in between | These are the client versions supported by HBW Helper. |
+| Minecraft 1.8.9, 1.9.x, 1.10.x, 1.11.x, 1.12.x, or 1.14.4 | These are the client versions supported by HBW Helper. |
 | Minecraft Forge for your Minecraft client version | This is the dependency of many Minecraft mods like HBW Helper. |
 | Access to Minecraft server `mc.hypixel.net` | This mod is designed only for Hypixel Bed Wars. Bed Wars on Hypixel China operated by NetEase is unsupported yet. |
 | `Game Options - Chat Settings - Chat` set to `Shown` in Minecraft | This mod detects information about a Bed Wars game by reading chat messages received from Hypixel. Please make sure you allow all messages received from Hypixel to show up in your client, or this mod will stop working. |
