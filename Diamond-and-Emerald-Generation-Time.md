@@ -65,7 +65,13 @@ if you try hard:
 If you are still concerned, but you still want to use other features of this
 mod, you can
 [turn this feature off](https://github.com/Leo3418/HBWHelper/wiki/Mod-Configuration#show-resource-generation-times)
-in HBW Helper settings.
+in HBW Helper settings. 
+
+Should you still worry that turning it off is insufficient, you may even choose
+to remove this feature by modifying this mod's source code; if your programming
+skills are not strong enough, you can ask a skilled programmer to do it on your
+behalf. This mod is free software, which means you have the freedom to change
+how it works.
 
 Please do keep in mind that my argument does not suggest official approval of
 this mod from Hypixel. Also, please remember that HBW Helper is distributed
