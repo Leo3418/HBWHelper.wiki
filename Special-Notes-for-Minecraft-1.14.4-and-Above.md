@@ -1,4 +1,4 @@
-With version 1.1.0 release of HBW Helper comes this mod's support for Minecraft
+With version 1.1.0 release of HBW Helper came this mod's support for Minecraft
 1.14.4. While this version was being worked on, Minecraft Forge, the platform
 many Minecraft mods (including HBW Helper) are built on, did not fully support
 Minecraft clients newer than 1.12.2, which made the the 1.14.4 variant of this
