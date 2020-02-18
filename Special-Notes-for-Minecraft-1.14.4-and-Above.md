@@ -55,25 +55,25 @@ I think this is not a significant issue for the following reasons:
   is like a road work: the alternative path might be bumpy, but once the work
   is complete, you no longer need to worry about it.
 
-## Mod Settings on Minecraft 1.14.4 and Older Versions are Separate
-If you have installed HBW Helper on an older version of Minecraft, and you
-upgrade to 1.14.4, your original settings for this mod will not be applied,
-although they are preserved and will still be applied if you go back to the old
-Minecraft version.
+## Mod Settings on Minecraft 1.14.4/Above and Pre-1.14.4 Versions are Separate
+If you have installed HBW Helper on a version of Minecraft older than 1.14.4,
+and you upgrade to 1.14.4 or above, your original settings for this mod will
+not be applied, although they are preserved and will still be applied if you go
+back to the old Minecraft version.
 
-If you have installed HBW Helper on Minecraft 1.14.4, and you downgrade to an
-older version of Minecraft, your original settings for this mod will not be
-applied either, although they are preserved and will still be applied if you go
-back to 1.14.4 too.
+If you have installed HBW Helper on Minecraft 1.14.4 or above, and you
+downgrade to a version of Minecraft older than 1.14.4, your original settings
+for this mod will not be applied either, although they are preserved and will
+still be applied if you go back to 1.14.4 too.
 
 This is because Minecraft Forge has changed the format of configuration files
 as of Minecraft 1.13. The new format and the old one are not compatible.
 
 If you have ever thought about configuring this mod on an older Minecraft
-version with the settings screen first and then moving to 1.14.4 to avoid using
-the settings command mentioned in the "no settings screen" section, then
-unfortunately, this will not work because this mod's settings on 1.14.4 and
-older versions are separate.
+version with the settings screen first and then moving to 1.14.4 or above to
+avoid using the settings command mentioned in the "no settings screen" section,
+then unfortunately, this will not work because this mod's settings on
+1.14.4/above and pre-1.14.4 versions are separate.
 
 ## No Support Planned for Minecraft 1.13.2, 1.14.2, 1.14.3
 Although HBW Helper strives to support all Minecraft client versions that are
