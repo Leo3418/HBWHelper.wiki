@@ -7,7 +7,7 @@ The way to adjust this mod's settings depends on which Minecraft version you ins
 Due to limitations of Minecraft Forge for Minecraft 1.14.4, this mod does not
 have a graphical user interface for adjusting the settings. For more details,
 click
-[here](https://github.com/Leo3418/HBWHelper/wiki/Special-Notes-for-Minecraft-1.14.4#no-settings-screen-on-minecraft-1144).
+[here](https://github.com/Leo3418/HBWHelper/wiki/Special-Notes-for-Minecraft-1.14.4-and-Above#no-settings-screen-on-minecraft-1144).
 
 Instead, you have to use the settings command - `/hbwhs` - to change this mod's options.
 
