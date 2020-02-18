@@ -10,7 +10,7 @@ on this mod's user interface:
 | Icon | Meaning |
 | :--: | :--- |
 | <img width="32" alt="Beacon" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/b/b3/Beacon.png?version=a681103bae8d178f7548a0500152b5e0"> | This icon indicates that your team have unlocked the "Heal Pool" upgrade. |
-| <img width="32" alt="Dragon egg" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/0/0b/Dragon_Egg.png?version=612e7dd412504d632e2e2b717dbbe291"> | This icon indicates that your team have unlocked the "Dragon Buff" upgrade. |
+| <img width="32" alt="Dragon egg" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/9/92/Dragon_Egg_JE1_BE1.png?version=df1b22dfc4c0467d96a5b5f57c39ef6f"> | This icon indicates that your team have unlocked the "Dragon Buff" upgrade. |
 
 Actually, these icons are in accordance with the icons that Hypixel uses in the
 team upgrade shop.
