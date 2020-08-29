@@ -65,7 +65,7 @@ on the HUD.
 
 This option controls whether status effects information is shown on the HUD
 when you are not playing Bed Wars.  Enabling this option would allow you to use
-this mod as a status effect HUD mod.  If the `Show status effects on HUD`
+this mod as a status effect HUD mod.  If the "Show status effects on HUD"
 option is disabled, even if you enable this option, the status effects
 information will not be shown.
 

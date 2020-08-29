@@ -4,12 +4,16 @@ generation on this mod's user interface.
 ![Next diamond generation time being shown on the user interface](https://user-images.githubusercontent.com/14175175/42143022-7d7210b2-7de5-11e8-8017-3fd0d90feee3.png)
 
 ## Frequently-asked Questions
-### Instead of the time, why am I seeing `Searching signal...`?
+
+### Instead of the time, why am I seeing "Searching signal..."?
+
 This is because you are too far away from a diamond generator or an emerald
-generator.  
+generator.
+
 When you are far from the generators, HBW Helper cannot read the text shown
 above the generators, nor can it obtain the time until the next generation from
-the text.  
+the text.
+
 When you approach a generator, this message would be replaced by the time.
 More specifically, if you could see the text above the generator with
 [OptiFine](https://optifine.net/home)'s zoom-in feature, HBW Helper would be
@@ -18,6 +22,7 @@ able to get the time, too.
 !["Searching signal..." is shown for next emerald generation time](https://user-images.githubusercontent.com/14175175/42143177-7315f772-7de6-11e8-9fef-e82c54fd69df.png)
 
 ### Does this feature make HBW Helper a hack?
+
 Only Hypixel has the right to say what is a disallowed hack on their server and
 what is not. However, here is my argument that it is not a hack.
 
@@ -75,10 +80,10 @@ how it works.
 
 Please do keep in mind that my argument does not suggest official approval of
 this mod from Hypixel. Also, please remember that HBW Helper is distributed
-without any warranty according to
-[Section 15 of its license](https://github.com/Leo3418/HBWHelper/blob/dev/LICENSE.txt#L589).
-I cannot guarantee that you will not be banned because of using this mod on
-Hypixel. Per
-[Section 16 of the license](https://github.com/Leo3418/HBWHelper/blob/dev/LICENSE.txt#L600),
-I will not be liable to your banned account if a punishment happens. Use this
-mod at your own risk.  
+without any warranty according to [section 15 of its
+license](https://github.com/Leo3418/HBWHelper/blob/dev/LICENSE.txt#L589).  I
+cannot guarantee that you will not be banned because of using this mod on
+Hypixel. Per [section 16 of the
+license](https://github.com/Leo3418/HBWHelper/blob/dev/LICENSE.txt#L600), I
+will not be liable to your banned account if a punishment happens. Use this mod
+at your own risk.

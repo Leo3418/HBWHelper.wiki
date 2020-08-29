@@ -2,6 +2,7 @@ This feature tracks your team's trap queue and shows it on this mod's user
 interface.
 
 ## Legend
+
 | Icon | Meaning |
 | :--: | :--- |
 | <img width="32" alt="Leather" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/20/Leather_TextureUpdate.png?version=903dcdfc88d89419be6ae623550641dd"> | The leather icon, which is identical to the icon for the trap menu in the team upgrade shop, is always the first icon in this row. |
@@ -14,13 +15,16 @@ Actually, these icons are in accordance with the icons that Hypixel uses in the
 team upgrade shop.
 
 ## Order of the Icons
+
 The order of the trap icons displayed on the user interface is trap No. 1 on the
 left, trap No. 2 in the center, and trap No. 3 on the right, as shown below:  
 ![Order of the icons](https://user-images.githubusercontent.com/14175175/45930511-0e020800-bf16-11e8-9737-3e2aab0db4c9.png)
 
 ## Known Issues for Bed Wars Castle
+
 - When two or more enemies enter your base at the same time, the trap queue
-tracked by this mod might be different from the actual trap queue in the game.
+  tracked by this mod might be different from the actual trap queue in the
+  game.
 
 ---
 Icons on this page are from [Minecraft Wiki](https://minecraft.gamepedia.com).
