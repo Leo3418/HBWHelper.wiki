@@ -5,13 +5,13 @@ interface.
 
 | Icon | Meaning |
 | :--: | :--- |
-| <img width="32" alt="Leather" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/20/Leather_TextureUpdate.png?version=903dcdfc88d89419be6ae623550641dd"> | The leather icon, which is identical to the icon for the trap menu in the team upgrade shop, is always the first icon in this row. |
-| <img width="32" alt="Tripwire hook" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/2/20/Tripwire_Hook_Connected_Off.png?version=cc2d71813809fbe1998d760c5227561b"> | The tripwire hook icon represents "It's a trap!". |
-| <img width="32" alt="Feather" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/3/33/Feather.png?version=b7e45bb2c5261bcc41fd7c87872e8f6b"> | The feather icon represents the Counter-Offensive Trap. |
-| <img width="32" alt="Redstone torch" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/da/Redstone_Torch.png?version=4ca065b536aac7ad7d03515113985370"> | The redstone torch icon represents the Alarm Trap. |
-| <img width="32" alt="Iron pickaxe" src="https://gamepedia.cursecdn.com/minecraft_gamepedia/a/a2/Iron_Pickaxe.png?version=792e02c00181b8a53b833889fa129657"> | The iron pickaxe represents the Miner Fatigue Trap. |
+| <img width="32" alt="Leather" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6d/Leather_JE2_BE2.png/revision/latest?cb=20190430052954"> | The leather icon, which is identical to the icon for the trap menu in the team upgrade shop, is always the first icon in this row. |
+| <img width="32" alt="Tripwire hook" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7f/Tripwire_Hook_JE5_BE2.png/revision/latest?cb=20191229174446"> | The tripwire hook icon represents "It's a trap!". |
+| <img width="32" alt="Feather" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png/revision/latest?cb=20190430052114"> | The feather icon represents the Counter-Offensive Trap. |
+| <img width="32" alt="Redstone torch" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/52/Redstone_Torch_JE2.png/revision/latest?cb=20200317204860"> | The redstone torch icon represents the Alarm Trap. |
+| <img width="32" alt="Iron pickaxe" src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d1/Iron_Pickaxe_JE3_BE2.png/revision/latest?cb=20200105053012"> | The iron pickaxe represents the Miner Fatigue Trap. |
 
-Actually, these icons are in accordance with the icons that Hypixel uses in the
+In fact, these icons are in accordance with the icons that Hypixel uses in the
 team upgrade shop.
 
 ## Order of the Icons
@@ -27,8 +27,9 @@ left, trap No. 2 in the center, and trap No. 3 on the right, as shown below:
   game.
 
 ---
+
 Icons on this page are from [Minecraft Wiki](https://minecraft.gamepedia.com).
 The tripwire hook icon and the redstone torch icon are licensed under
 [Creative Commons Attribution-NonCommercial 3.0 License](https://creativecommons.org/licenses/by-nc/3.0/),
-whereas other icons are subject to
+whereas other icons are subjects to
 [Mojang's Brand and Asset Usage Guidelines](https://account.mojang.com/documents/brand_guidelines).
