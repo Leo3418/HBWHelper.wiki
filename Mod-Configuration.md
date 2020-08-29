@@ -5,13 +5,13 @@ how to change this mod's settings and the meaning of each option.
 
 1. Open the mod options screen of Minecraft Forge:
 
-  - If you are in the main menu with the Minecraft logo, click on "Mods". Note:
-    this is the **only** way to open the mod options screen on Minecraft 1.14.4
-    and above.
+  - If you are in the main menu with the Minecraft logo, click on the "Mods"
+    button.  **Note**: on Minecraft 1.14.4 and above, this is the **only** way
+    to open the mod options screen.
 
   - **For Minecraft 1.8.9, 1.9.x, 1.10.x, 1.11.x and 1.12.x only**: If you are
     in the game, open the game menu (usually by pressing the `ESC` key), then
-    click on "Mod Options".
+    click on the "Mod Options" button.
 
 2. Select "HBW Helper" in the widget on the left side.
 
